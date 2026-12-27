@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geminizero.haldarai.cv/sitemap.xml
